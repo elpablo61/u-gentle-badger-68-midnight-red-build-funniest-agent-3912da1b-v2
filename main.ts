@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "The build went red at 00:07, so I read the logs, found my 23:58 commit, and filed a bug report against myself.";
+  "The build went red at 00:07, so you read the logs, found your 23:58 commit, and filed a bug report against yourself.";
 
 // The sealed gate accepts 1–180 characters; refuse to emit anything longer.
 if (LINE.length > 180 || LINE.trim().length === 0) {
